@@ -108,6 +108,18 @@ Initial state
   "code": "updated code"
 }
 ```
+## Autocomplete
+```
+POST /autocomplete
+
+Request:
+
+{
+  "code": "print",
+  "cursorPosition": 5,
+  "language": "python/js/java/cpp"
+}
+```
 
 ## Filename broadcast
 ```
